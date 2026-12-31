@@ -19,7 +19,6 @@ Casa Taco lets visitors explore the menu, learn the restaurant's story, check op
 ```text
 casa-taco/
 ├── index.html
-├── about.html
 ├── reservation.html
 ├── contact.html
 ├── images/
